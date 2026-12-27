@@ -1,11 +1,11 @@
 # Hi, I'm Sara Breisch 👋
 
-**Computer Science Student | Full Stack Developer**
+**Practical Software Engineer (MAHAT certificate) | Full Stack Developer**
 
-- 🎓 Completing a B.Sc. in Computer Science at the Lev Academic Center (JCT), Advanced Software Program, High Honors Track
+- 🎓 Practical Software Engineer certificate (MAHAT), Lev Academic Center (JCT), Advanced Software Program, High Honors Track
 - 🤖 Software Engineering & AI Training Program, Google & Reichman AI Tech School
 - 🔬 Hardware Verification & VLSI Practicum at Ready: Verilog and UVM testbenches
-- 💼 Looking for a junior developer / student position
+- 💼 Looking for a junior developer position
 
 ## Featured projects
 
